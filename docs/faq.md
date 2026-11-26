@@ -124,6 +124,10 @@ Yes. Every line stores the source text it was extracted from at project creation
 
 Yes, as a `.rtpatch` — a compact file carrying **your text only, no game files** — which another user applies in one click. You can also export to `.xlsx` for Excel, Google Sheets or a human translator, or to CSV or JSON for your own scripts, and import any of them back. Free accounts get one export and one import every three days.
 
+### Can I play the translated game on my phone?
+
+On Android, yes, for Ren'Py, RPG Maker MV and MZ, and TyranoBuilder games. RuneTranslate builds an Android app of the translated game, ready to install, and sends it to your phone with a QR code (Supporter plan and up). You don't need Java, Android Studio or the Android SDK. Other engines stay PC games, and there is no iPhone version. → **[How it works](https://runetranslate.com/blog/port-pc-game-to-android)**
+
 ### Is it legal to use on a game I own?
 
 Translating a game you legally own for your own use is generally fine, and fan translation has a long history. Distributing game files is not — which is why patch export carries your text and nothing else. Respect each game's licence and the wishes of its developer, and do not redistribute anything you did not create.
