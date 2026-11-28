@@ -126,7 +126,7 @@ Yes, as a `.rtpatch` — a compact file carrying **your text only, no game files
 
 ### Can I play the translated game on my phone?
 
-On Android, yes, for Ren'Py, RPG Maker MV and MZ, and TyranoBuilder games. RuneTranslate builds an Android app of the translated game, ready to install, and sends it to your phone with a QR code (Supporter plan and up). You don't need Java, Android Studio or the Android SDK. Other engines stay PC games, and there is no iPhone version. → **[How it works](https://runetranslate.com/blog/port-pc-game-to-android)**
+On Android, yes, for Ren'Py, RPG Maker MV and MZ, and TyranoBuilder games. RuneTranslate builds an Android app of the translated game, ready to install, and sends it to your phone with a QR code (every plan; Free includes 1 build a day). You don't need Java, Android Studio or the Android SDK. Other engines stay PC games, and there is no iPhone version. → **[How it works](https://runetranslate.com/blog/port-pc-game-to-android)**
 
 ### Is it legal to use on a game I own?
 

@@ -232,7 +232,7 @@ Export your translations as a compact `.rtpatch` another user applies in one cli
 
 ### 📱 Port to Android: play the translated game on your phone
 
-New in 1.7.0. Click **Android** in the editor and RuneTranslate builds an Android app (APK) of a Ren'Py (6.99 to 8), RPG Maker MV or MZ, or TyranoBuilder game, with your translation in it. It checks the game first and lists anything that only works on a computer, builds and signs the app itself, so there is no Java, Android Studio or Android SDK to set up, and sends it to your phone with a QR code over your home network, or you copy it over USB. A newer build installs over the old one and keeps your saves. Android 7.0 or newer. *Supporter plan and up, with a number of builds a day.* → **[Port a PC game to Android](https://runetranslate.com/blog/port-pc-game-to-android)**
+New in 1.7.0. Click **Android** in the editor and RuneTranslate builds an Android app (APK) of a Ren'Py (6.99 to 8), RPG Maker MV or MZ, or TyranoBuilder game, with your translation in it. It checks the game first and lists anything that only works on a computer, builds and signs the app itself, so there is no Java, Android Studio or Android SDK to set up, and sends it to your phone with a QR code over your home network, or you copy it over USB. A newer build installs over the old one and keeps your saves. Android 7.0 or newer. *Every plan can build: Free includes 1 build a day, Supporter 10, Pro 20 and Ultimate 30.* → **[Port a PC game to Android](https://runetranslate.com/blog/port-pc-game-to-android)**
 
 ### 🧑‍💻 Developer interchange — bring your own strings
 
@@ -270,7 +270,7 @@ Connect Claude Desktop to RuneTranslate over the open MCP standard and just talk
 | Overnight queue | — | 10 games | 30 games | 50 games |
 | Host collaborative projects | — | ✅ | ✅ | ✅ |
 | Image Studio | read-only | about 50 pages / day | about 270 pages / day | about 540 pages / day |
-| Port to Android | — | 5 builds / day | 15 builds / day | 30 builds / day |
+| Port to Android | 1 build / day | 10 builds / day | 20 builds / day | 30 builds / day |
 | Patch export / import | 1 + 1 every 3 days | unlimited | unlimited | unlimited |
 | RT Coins a month (more with a streak) | — | 100 | 200 | 350 |
 | Animated scene themes | — | — | ✅ | ✅ |
@@ -349,7 +349,7 @@ Usually one sitting. A short visual novel of a few thousand lines takes minutes 
 
 ### Can I play the translated game on my phone?
 
-On Android, yes, for Ren'Py, RPG Maker MV and MZ, and TyranoBuilder games. RuneTranslate builds an Android app of the translated game, ready to install, and sends it to your phone with a QR code (Supporter plan and up). You don't need Java, Android Studio or the Android SDK. Other engines stay PC games, and there is no iPhone version. → **[How it works](https://runetranslate.com/blog/port-pc-game-to-android)**
+On Android, yes, for Ren'Py, RPG Maker MV and MZ, and TyranoBuilder games. RuneTranslate builds an Android app of the translated game, ready to install, and sends it to your phone with a QR code (every plan; Free includes 1 build a day). You don't need Java, Android Studio or the Android SDK. Other engines stay PC games, and there is no iPhone version. → **[How it works](https://runetranslate.com/blog/port-pc-game-to-android)**
 
 ### Does it work on games from Steam or itch.io?
 
